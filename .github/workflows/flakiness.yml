@@ -29,7 +29,7 @@ jobs:
       - run: cat flakiness.md >> $GITHUB_STEP_SUMMARY
       - id: slack
         run: echo "report=$(cat flakiness.txt)" >> $GITHUB_OUTPUT
-      - uses: slackapi/slack-github-action@91efab103c0de0a537f72a35f6b8cda0ee76bf0a # v2.1.0
+      - uses: slackapi/slack-github-action@0bc3581177d9a0f8d555e07689384b376528e8fa # v4.1.0
         if: github.event_name == 'schedule'
         with:
           method: chat.postMessage
